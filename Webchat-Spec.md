@@ -94,19 +94,35 @@ Client prestige leveled up--literally sends a notify
 
 ## Server Commands
 
-`INVALID`  
-`ACCEPTTOS`  
-`LOGGED`  
-`IDENTIFY <status>`  
-`PING <data ...>`  
-`PONG <data ...>`  
-`PINGTIME <time>`  
-`INFO <type> <data ...>`  
-`STATUS <number> <display>`  
-`COLOR <identifier> <hex>`  
-`FLAIR <icon>`  
-`CHAT <username> <display name> <destination> <access> <message ...>`  
-`NOTIFY <type> <access> <username> <display name> <message ...>`  
-`USER <type> [data ...]`  
-`FRIEND <type> [data ...]`  
-`BLOCK <type> [data ...]`  
+#### `INVALID`  
+Sent command was invalid.
+
+#### `ACCEPTTOS`  
+Client needs to accept the TOS before they can log in. Clients should display the TOS now.
+
+#### `LOGGED`  
+Client has logged in successfully!
+
+#### `IDENTIFY <status>`  
+Status of the client's identification
+- `status`: string can be any of these:
+  - `CHALLENGE`: client ~~is Jeff~~ needs to identify before doing anything else
+  - `SUCCESS`: client's login information was good, expect lots of login info
+  - `INVALID`: client's login information was wrong
+  - `OUTOFDATE`: client's game is not up to date
+  - `OFFLINE`: server is offline for maintenance
+  - `NEEDACTIVATION`: client needs to activate their account and should check their spam inbox
+  - `BANNED`: client plays the tuba
+
+#### `PING <data ...>`  
+#### `PONG <data ...>`  
+#### `PINGTIME <time>`  
+#### `INFO <type> <data ...>`  
+#### `STATUS <number> <display>`  
+#### `COLOR <identifier> <hex>`  
+#### `FLAIR <icon>`  
+#### `CHAT <username> <display name> <destination> <access> <message ...>`  
+#### `NOTIFY <type> <access> <username> <display name> <message ...>`  
+#### `USER <type> [data ...]`  
+#### `FRIEND <type> [data ...]`  
+#### `BLOCK <type> [data ...]`  
