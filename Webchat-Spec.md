@@ -185,8 +185,8 @@ Friend list information
 - `type`: string can be any of these:
   - `START`: start of friend list
   - `DONE`: end of friend list
-  - `INFO`: `data` is of the format `<username> <display name>`
-- `NAME`: ?string see `type` for how this is used
+  - `NAME`: `data` is of the format `<username> <display name>`
+- `data`: ?string see `type` for how this is used
 
 #### `BLOCK <type> [data ...]`  
 Block list information
