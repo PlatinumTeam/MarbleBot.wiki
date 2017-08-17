@@ -1,5 +1,5 @@
 Full list of commands the client will send:
-`IDENTIFY <username ...>
+```IDENTIFY <username ...>
 RELOGIN
 VERIFY <version> <password ...>
 KEY <key ...>
@@ -22,10 +22,10 @@ FRIENDLIST
 BLOCK <username>
 UNBLOCK <username>
 ACCEPTTOS
-ICESHARDACHIEVEMENT`
+ICESHARDACHIEVEMENT```
 
 Full list of commands the server will send:
-`INVALID
+```INVALID
 ACCEPTTOS
 LOGGED
 IDENTIFY <status>
@@ -37,7 +37,7 @@ STATUS <number> <display>
 COLOR <identifier> <hex>
 FLAIR <icon>
 CHAT <username> <display name> <destination> <access> <message ...>
-NOTIFY <type> <access> <username> <display name> <message ...>`
+NOTIFY <type> <access> <username> <display name> <message ...>
 USER <type> [data ...]
 FRIEND <type> [data ...]
-BLOCK <type> [data ...].]
+BLOCK <type> [data ...]```
