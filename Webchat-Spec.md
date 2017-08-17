@@ -1,5 +1,4 @@
-Full list of commands the client will send:
-
+## Client Commands
 #### `IDENTIFY <username ...>`  
 How the client tells the server who they are
 - `username`: string of client's username
@@ -93,8 +92,7 @@ Client prestige leveled up--literally sends a notify
 
 ***
 
-
-Full list of commands the server will send:
+## Server Commands
 
 `INVALID`  
 `ACCEPTTOS`  
