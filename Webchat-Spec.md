@@ -174,9 +174,24 @@ Outgoing notifications
 
 #### `USER <type> [data ...]`  
 User list information
+- `type`: string can be any of these:
+  - `START`: start of userlist
+  - `DONE`: end of userlist
+  - `INFO`: `data` is of the format `<username> <access> <location> <display name> <color> <flair> <prefix> <suffix>`
+- `data`: ?string see `type` for how this is used
 
 #### `FRIEND <type> [data ...]`  
 Friend list information
+- `type`: string can be any of these:
+  - `START`: start of friend list
+  - `DONE`: end of friend list
+  - `INFO`: `data` is of the format `<username> <display name>`
+- `NAME`: ?string see `type` for how this is used
 
 #### `BLOCK <type> [data ...]`  
 Block list information
+- `type`: string can be any of these:
+  - `START`: start of block list
+  - `DONE`: end of block list
+  - `INFO`: `data` is of the format `<username> <display name>`
+- `data`: ?string see `type` for how this is used
