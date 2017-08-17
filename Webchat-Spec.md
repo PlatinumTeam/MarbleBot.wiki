@@ -115,14 +115,68 @@ Status of the client's identification
   - `BANNED`: client plays the tuba
 
 #### `PING <data ...>`  
+Server wants to make sure the client is still connected, client should send exactly the same data back
+- `data`: string ping data to return
+
 #### `PONG <data ...>`  
+Server is responding to a client PING
+- `data`: string ping data from client
+
 #### `PINGTIME <time>`  
-#### `INFO <type> <data ...>`  
-#### `STATUS <number> <display>`  
+How long the client took to respond to the PING
+- `time`: int time, in seconds, that the ping took to respond
+
+#### `INFO <type> [data ...]`  
+Server info that the client should know about.
+- `type`: string can by any of these:
+  - `LOGGING`: client should enable debug logging
+  - `ACCESS`: data is the client's access level
+  - `DISPLAY`: data is the client's display name
+  - `SERVERTIME`: data is the server's current time
+  - `WELCOME`: data is the welcome message
+  - `DEFAULT`: data is the default high score for the leaderboards
+  - `ADDRESS`: data is the client's IP address
+  - `HELP`: data is `<page> <contents...>' where `page` is the help page and `contents` are its contents
+  - `PRIVILEGE`: data is the client's privilege level
+  - `USERNAME`: data is the client's username (for guests)
+  - `CANCHAT`: data is if the chat bar should be enabled
+- `data`: ?string see type field for how this is used
+
+#### `STATUS <location> <display>`  
+Location status index names
+- `location`: int the location index
+- `display`: string how the location should be displayed
+
 #### `COLOR <identifier> <hex>`  
+Default color hex values
+- `identifier`: string the identifier for the color
+- `hex`: string the hex code for that color
+
 #### `FLAIR <icon>`  
+List of flair so clients can predownload them all
+- `icon`: string of the flair name
+
 #### `CHAT <username> <display name> <destination> <access> <message ...>`  
-#### `NOTIFY <type> <access> <username> <display name> <message ...>`  
+Outgoing chat messages to clients
+- `username`: string username of sender
+- `display name`: string display name of sender
+- `destination`: string username of destination client; empty if global
+- `access`: int access level of sender
+- `message`: string message contents
+
+#### `NOTIFY <type> <access> <username> <display name> [message ...]`  
+Outgoing notifications
+- `type`: string type of notification
+- `access`: int access level required to see this notification
+- `username`: string username of notification target
+- `display name`: string display name of notification target
+- `message`: ?string message with the notification
+
 #### `USER <type> [data ...]`  
+User list information
+
 #### `FRIEND <type> [data ...]`  
+Friend list information
+
 #### `BLOCK <type> [data ...]`  
+Block list information
