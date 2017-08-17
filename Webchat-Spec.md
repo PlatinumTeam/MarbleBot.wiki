@@ -22,8 +22,7 @@ Full list of commands the client will send:
 `FRIENDLIST`  
 `BLOCK <username>`  
 `UNBLOCK <username>`  
-`ACCEPTTOS`  
-`ICESHARDACHIEVEMENT`  
+`ACCEPTTOS`    
 
 
 ***
