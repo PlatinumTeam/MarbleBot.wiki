@@ -12,17 +12,18 @@ Full list of commands the client will send:
 `SESSION <session ...>`  
 `TRACK <tracking info ...>`  
 `GUITRACK <tracking info ...>`  
-`LEVELUP <level>`  
-`TASKCOMPLETE <task name>`  
-`ACHIEVEMENT <achievement name>`  
-`MASTERY <level>`  
-`PRESTIGEUP <level>`  
 `FRIEND <username>`  
 `FRIENDDEL <username>`  
 `FRIENDLIST`  
 `BLOCK <username>`  
 `UNBLOCK <username>`  
 `ACCEPTTOS`    
+Fubar (to be deprecated):  
+`LEVELUP <level>`  
+`TASKCOMPLETE <task name>`  
+`ACHIEVEMENT <achievement name>`  
+`MASTERY <level>`  
+`PRESTIGEUP <level>`  
 
 
 ***
